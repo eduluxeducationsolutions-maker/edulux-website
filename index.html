@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edulux Education Solutions</title>
+<meta name="claude:search" content="Website for Edulux Education Solutions, an education consultancy in Singasandra, Bangalore that guides students after 12th to the right course and college. Visitors search a course finder with duration, eligibility and careers for engineering, medical, nursing, allied health, management, commerce, law, arts, design, aviation and more, then book a free consultation. Plum and magenta design matching the Edulux open-book logo.">
+<link rel="icon" href="logo-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170a20);--ink:light-dark(#2a1033,#f7ecfb);--mute:light-dark(#62506b,#c9b6d3);--co:#5c1f72;--coD:#4a1760;--pu:#9d33b0;--mg:#bc458c;--sky:light-dark(#f8eefb,#22102d);--sun:#f2a3d0;--line:light-dark(#ecdcf2,#3b2149);--card:light-dark(#fff,#231030)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lexend,system-ui,sans-serif;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:20px}
+p{margin:0 0 1em}a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:18px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--mg);outline-offset:2px}
+.sun{background:var(--mg);color:#fff}.sun:hover{background:#a63a7a}.ghost{border-color:currentColor;color:inherit;background:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:68px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px Lexend,sans-serif;text-decoration:none;margin-right:auto;line-height:1.1}.logo img{height:46px;width:auto}header .logo>span{background:linear-gradient(#622774,#c53364);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.05em}header .logo small{-webkit-text-fill-color:var(--mute);letter-spacing:.06em}
+.logo small{display:block;font:500 12px Figtree,sans-serif;opacity:.8;letter-spacing:.01em}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
+nav a:hover{background:var(--sky)}
+#menu{display:none;background:none;border:2px solid var(--line);color:var(--ink);border-radius:10px;min-height:44px;min-width:44px;font-size:20px}
+@media(max-width:900px){#menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;padding:8px max(5vw,16px) 16px}nav.open{display:flex}header .cta{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Edulux Education Solutions home">
+      <img src="logo-icon.svg" alt="">
+      <span>Edulux<small>Education Solutions</small></span>
+    </a>
+    <nav id="nav">
+      <a href="#courses">Courses</a><a href="#how">How it works</a><a href="#about">About us</a><a href="#colleges">Colleges</a><a href="#exams">Entrance exams</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn sun cta" href="#contact">Free consultation</a>
+    <button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<style>
+#top{background:linear-gradient(160deg,#5c1f72,#7a2a7e 60%,#9a3a85);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(38px,5.4vw,60px);margin-bottom:.35em}
+.hero .lead{color:#f1def5;font-size:19px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 34px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:clamp(32px,5vw,64px)}
+.chips span{background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-size:14.5px}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.art{order:-1;max-width:460px;margin:0 auto;width:100%}.chips{padding-bottom:24px}}
+</style>
+<section id="top" class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Find the right course. Build the right career.</h1>
+      <p class="lead">Edulux Education Solutions is an education consultancy in Bangalore. We help students and parents choose a course after 12th, shortlist colleges and complete admission with clear, honest advice, from the first enquiry to enrolment.</p>
+      <div class="acts">
+        <a class="btn sun" href="#contact">Book a free consultation</a>
+        <a class="btn ghost" href="#courses">Find your course</a>
+      </div>
+      <div class="chips"><span>Admissions 2027 open</span><span>Medical</span><span>Nursing</span><span>Engineering</span><span>Management</span><span>Science</span><span>Commerce</span><span>Law</span><span>Arts</span><span>Design</span><span>Aviation</span></div>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 520 440" role="img" aria-label="Illustration of a graduate with a diploma in front of a college building, with caps thrown in the air">
+        <defs>
+          <radialGradient id="hg" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#ffe6f4" stop-opacity=".9"/><stop offset=".5" stop-color="#f08ac4" stop-opacity=".35"/><stop offset="1" stop-color="#f08ac4" stop-opacity="0"/></radialGradient>
+          <linearGradient id="bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1dcf6"/></linearGradient>
+          <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9d33b0"/><stop offset="1" stop-color="#4a1760"/></linearGradient>
+          <linearGradient id="gown" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9509a"/><stop offset="1" stop-color="#8e2f72"/></linearGradient>
+        </defs>
+        <ellipse cx="260" cy="230" rx="250" ry="225" fill="url(#hg)"/>
+        <circle cx="70" cy="60" r="3" fill="#fff" opacity=".6"/><circle cx="455" cy="40" r="2.5" fill="#fff" opacity=".55"/><circle cx="490" cy="150" r="2" fill="#fff" opacity=".5"/>
+        <!-- far trees -->
+        <g fill="#7a2f86" opacity=".55"><circle cx="40" cy="300" r="34"/><circle cx="80" cy="290" r="28"/><circle cx="470" cy="296" r="34"/><circle cx="505" cy="306" r="26"/></g>
+        <!-- college building -->
+        <g>
+          <rect x="120" y="190" width="280" height="140" fill="url(#bw)"/>
+          <rect x="120" y="190" width="280" height="14" fill="#e3c4ee"/>
+          <path d="M104 192 260 120l156 72z" fill="#ffffff"/>
+          <path d="M260 120l156 72H260z" fill="#ead2f1"/>
+          <circle cx="260" cy="166" r="14" fill="none" stroke="#bc458c" stroke-width="4"/>
+          <path d="M260 158v8l5 4" stroke="#bc458c" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <g fill="#ffffff" stroke="#e3c4ee" stroke-width="2">
+            <rect x="140" y="212" width="18" height="112"/><rect x="186" y="212" width="18" height="112"/><rect x="232" y="212" width="18" height="112"/><rect x="270" y="212" width="18" height="112"/><rect x="316" y="212" width="18" height="112"/><rect x="362" y="212" width="18" height="112"/>
+          </g>
+          <g fill="#d7b3e4"><rect x="158" y="212" width="6" height="112"/><rect x="204" y="212" width="6" height="112"/><rect x="250" y="212" width="6" height="112"/><rect x="288" y="212" width="6" height="112"/><rect x="334" y="212" width="6" height="112"/><rect x="380" y="212" width="6" height="112"/></g>
+          <path d="M250 324v-44a10 10 0 0 1 20 0v44z" fill="#5c1f72"/>
+          <rect x="108" y="324" width="304" height="10" fill="#f6e6fb"/><rect x="96" y="334" width="328" height="10" fill="#ead2f1"/>
+        </g>
+        <!-- ground -->
+        <path d="M0 344c90-12 170-16 260-16s170 4 260 16v96H0z" fill="url(#gr)"/>
+        <ellipse cx="300" cy="420" rx="70" ry="10" fill="#2a0f35" opacity=".45"/>
+        <!-- near tree -->
+        <g><rect x="446" y="300" width="10" height="60" fill="#3d1450"/><circle cx="451" cy="290" r="38" fill="#6d2580"/><circle cx="440" cy="280" r="22" fill="#8a3a99"/></g>
+        <!-- graduate -->
+        <g transform="translate(300 250)">
+          <path d="M-38 170 -30 70c4-24 18-34 30-34s26 10 30 34l8 100z" fill="url(#gown)"/>
+          <path d="M0 36c12 0 26 10 30 34l8 100H0z" fill="#000" opacity=".12"/>
+          <path d="M-14 40 0 62 14 40z" fill="#ffe6f4"/>
+          <rect x="-7" y="26" width="14" height="14" fill="#a8695a"/>
+          <circle cx="0" cy="12" r="20" fill="#b97a68"/>
+          <path d="M-20 10c0-16 10-24 20-24s20 8 20 24c-6-6-12-8-20-8s-14 2-20 8z" fill="#2a0f35"/>
+          <path d="M-36 -12 0 -28l36 16-36 16z" fill="#2a0f35"/>
+          <path d="M-20 -6v10c12 6 28 6 40 0v-10l-20 8z" fill="#3d1450"/>
+          <path d="M28 -9v26" stroke="#f6b6dc" stroke-width="2.5"/><circle cx="28" cy="19" r="4" fill="#f6b6dc"/>
+          <path d="M26 64c16-8 30-28 34-50" stroke="#c9509a" stroke-width="16" stroke-linecap="round" fill="none"/>
+          <circle cx="60" cy="10" r="8" fill="#b97a68"/>
+          <g transform="translate(60 -2) rotate(-30)"><rect x="-6" y="-26" width="12" height="40" rx="5" fill="#fff"/><rect x="-7" y="-6" width="14" height="5" fill="#bc458c"/></g>
+          <path d="M-26 70c-6 24-4 44 2 58" stroke="#a83f82" stroke-width="14" stroke-linecap="round" fill="none"/>
+        </g>
+        <!-- flying caps -->
+        <g fill="#2a0f35">
+          <g transform="translate(110 92) rotate(-18)"><path d="M-22 0 0-10 22 0 0 10z"/><path d="M-12 4v6c8 4 16 4 24 0v-6l-12 5z" fill="#3d1450"/><path d="M16 1v14" stroke="#f6b6dc" stroke-width="2"/></g>
+          <g transform="translate(410 96) rotate(22)"><path d="M-20 0 0-9 20 0 0 9z"/><path d="M-11 4v6c7 4 15 4 22 0v-6l-11 4z" fill="#3d1450"/><path d="M-15 1v13" stroke="#f6b6dc" stroke-width="2"/></g>
+          <g transform="translate(360 40) rotate(-8) scale(.7)"><path d="M-20 0 0-9 20 0 0 9z"/><path d="M14 1v13" stroke="#f6b6dc" stroke-width="2"/></g>
+        </g>
+        <g fill="#f6b6dc"><circle cx="160" cy="50" r="4"/><rect x="200" y="78" width="7" height="7" transform="rotate(30 203 81)"/><circle cx="330" cy="88" r="3.5"/><rect x="452" y="200" width="7" height="7" transform="rotate(20 455 203)" fill="#ffe6f4"/><circle cx="70" cy="150" r="3"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+#courses .tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+#q{flex:1 1 260px;max-width:420px;border-radius:999px;padding-left:20px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Figtree,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--pu);border-color:var(--pu);color:#fff}
+#count{color:var(--mute);font-size:15px;margin:14px 0 0}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:18px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+.cat header{all:unset;display:flex;gap:14px;align-items:center;margin-bottom:10px}
+.cat .ic{width:48px;height:48px;flex:none;border-radius:14px;background:var(--sky);display:grid;place-items:center}
+.cat h3{margin:0}
+.cat .route{font-size:14.5px;color:var(--mute);margin:0 0 12px}
+.cat .route b{color:var(--mg);font-weight:600}
+.cat ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.cat li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-bottom:1px solid var(--line)}.cat li small{grid-column:1/-1;color:var(--mute);font-size:14px;line-height:1.4}
+.cat li:last-child{border:0}
+.cat li span{font-size:13.5px;color:var(--mg);font-weight:600;white-space:nowrap;text-align:right}
+.cat li button{all:unset;cursor:pointer;font-weight:600}
+.cat li button:hover{color:var(--mg);text-decoration:underline}
+.cat li button:focus-visible{outline:3px solid var(--mg);outline-offset:2px}
+mark{background:#f6c9e3;color:inherit;border-radius:3px}
+.disc{font-size:13.5px;color:var(--mute);margin-top:20px}
+</style>
+<section id="courses" class="band">
+  <div class="wrap">
+    <h2>Courses after 12th</h2>
+    <p class="lead">Search every course we guide students into, filter by your 12th stream, and tap a course to ask us about colleges, fees and seats in Karnataka.</p>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search a course, e.g. physiotherapy, BCA, law" aria-label="Search courses">
+      <div class="filters" role="group" aria-label="Filter by 12th stream">
+        <button data-f="all" aria-pressed="true">All streams</button><button data-f="M" aria-pressed="false">Science, PCM</button><button data-f="B" aria-pressed="false">Science, PCB</button><button data-f="A" aria-pressed="false">Commerce and arts</button><button data-f="G" aria-pressed="false">After graduation</button>
+      </div>
+    </div>
+    <p id="count" aria-live="polite"></p>
+    <div class="cats" id="cats"></div>
+    <p class="disc">Details are typical figures and may vary by college and year. Duration, eligibility and entrance exams differ between colleges and universities, so please confirm with the college before applying. We will confirm the latest details for you.</p>
+  </div>
+</section>
+
+<style>
+#how{background:var(--sky)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin-top:32px;counter-reset:s}
+.step{padding:0 22px 0 0;position:relative}
+.step .n{width:46px;height:46px;border-radius:50%;background:linear-gradient(#9d33b0,#bc458c);color:#fff;display:grid;place-items:center;font:700 19px Lexend,sans-serif;position:relative;z-index:1}
+.step::before{content:"";position:absolute;top:22px;left:46px;right:0;height:2px;background:var(--line)}
+.step:last-child::before{display:none}
+.step h3{margin-top:16px}
+.step p{color:var(--mute)}
+@media(max-width:700px){.step{padding:0 0 18px 64px}.step .n{position:absolute;left:0;top:0}.step h3{margin-top:8px}.step::before{top:46px;bottom:0;left:22px;right:auto;width:2px;height:auto}}
+</style>
+<section id="how" class="band">
+  <div class="wrap">
+    <h2>Admission made simple</h2>
+    <p class="lead">Three steps from your first call to your admission letter.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.why ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.why li{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.why li:last-child{border:0}
+.why li svg{width:34px;height:34px}
+.why li p{margin:0;color:var(--mute)}
+.why li h3{margin:0 0 4px;font-size:18.5px}
+.quote{background:linear-gradient(135deg,#9d33b0,#bc458c);color:#fff;border-radius:22px;padding:clamp(24px,3vw,36px)}
+.quote p{font:600 clamp(22px,2.6vw,28px)/1.25 Lexend,sans-serif;margin-bottom:.6em}
+@media(max-width:820px){.why{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band">
+  <div class="wrap why">
+    <div>
+      <h2>One partner for your whole learning journey</h2>
+      <p class="lead">Edulux Education Solutions is based in Singasandra, Bangalore. We give students and parents personalised, honest advice, with no pressure and only facts you can check, and stay with you from enquiry to enrolment.</p>
+      <div class="quote">
+        <p>Every great career starts with one good decision.</p>
+        <span>Personalised guidance · Honest and clear · End-to-end support · Local and approachable</span>
+      </div>
+    </div>
+    <ul id="why"></ul>
+  </div>
+</section>
+
+<style>
+#exams{background:#5c1f72;color:#fff}
+.sch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.sch .lead{color:#f1def5}
+.sch ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.sch li{background:rgba(255,255,255,.1);border-radius:16px;padding:18px}
+.sch li b{display:block;font:700 17.5px Lexend,sans-serif;margin-bottom:4px}
+.sch li span{color:#f1def5;font-size:15px}
+@media(max-width:820px){.sch{grid-template-columns:1fr}}
+</style>
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:28px}
+.col{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:grid;gap:8px;align-content:start}
+.col span{justify-self:start;background:var(--sky);color:var(--pu);border-radius:999px;padding:3px 12px;font-size:13.5px;font-weight:600}
+.col b{font:600 18px/1.3 Lexend,sans-serif}
+</style>
+<section id="colleges" class="band">
+  <div class="wrap">
+    <h2>Your path to Bangalore's top colleges</h2>
+    <p class="lead">Expert admission guidance for engineering, medical, management, and arts and science colleges across Bangalore and Karnataka.</p>
+    <div class="cols" id="cols"></div>
+    <p class="disc">College names are the property of their respective institutions. Edulux is an independent admission guidance service.</p>
+  </div>
+</section>
+
+<section id="exams" class="band">
+  <div class="wrap sch">
+    <div>
+      <h2>Know your entrance exams</h2>
+      <p class="lead">Which exam opens which door. Exam names, dates and rules change every year, and we will confirm the latest details for you.</p>
+      <a class="btn sun" href="#contact">Ask about your rank</a>
+    </div>
+    <ul id="sch"></ul>
+  </div>
+</section>
+
+<style>
+#stories{background:var(--sky)}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:28px}
+.st figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.st blockquote{margin:0;font-size:17px;line-height:1.55}
+.st figcaption b{display:block;font-family:Lexend,sans-serif}.st figcaption span{color:var(--mute);font-size:14.5px}
+.invite{background:linear-gradient(135deg,#5c1f72,#9d33b0 60%,#bc458c);color:#fff;border-radius:22px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:28px}
+.invite h3{font-size:clamp(22px,2.6vw,30px)}.invite p{color:#f1def5;margin:0}
+.invite .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.invite .ghost{color:#fff}
+@media(max-width:760px){.invite{grid-template-columns:1fr}.invite .acts{justify-content:flex-start}}
+</style>
+<section id="stories" class="band">
+  <div class="wrap">
+    <h2>What students and parents say</h2>
+    <p class="lead">Real experiences from families we have guided through admission.</p>
+    <div class="st" id="tlist"></div>
+    <div class="invite">
+      <div>
+        <h3>Got admission with Edulux? Tell us how it went.</h3>
+        <p>Send us a few lines about your experience, with your name and the course or college you joined. With your permission, we will share it here to help other families decide.</p>
+      </div>
+      <div class="acts">
+        <a class="btn sun" href="https://wa.me/919539137444?text=Hi%20Edulux%2C%20I%20would%20like%20to%20share%20my%20admission%20experience%3A%20">Share on WhatsApp</a>
+        <a class="btn ghost" href="mailto:eduluxeducationsolutions@gmail.com?subject=My%20Edulux%20experience">Email us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font:600 18px Lexend,sans-serif;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:26px;color:var(--mg);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);padding-right:30px}
+</style>
+<section id="faq" class="band">
+  <div class="wrap">
+    <h2>Questions students and parents ask</h2>
+    <div id="faqs"></div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--sky)}
+.ct{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px)}
+.info{display:grid;gap:18px;margin-top:24px}
+.info div{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.info .ic{width:44px;height:44px;border-radius:12px;background:var(--pu);display:grid;place-items:center}
+.info b{display:block}.info span{color:var(--mute)}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px Figtree,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn{grid-column:1/-1;background:var(--mg);color:#fff}
+#done{grid-column:1/-1;display:none;background:var(--sky);border:1.5px solid var(--mg);color:var(--ink);border-radius:14px;padding:16px;font-weight:500}
+.note{font-size:13.5px;color:var(--mute);margin:10px 0 0}.info a{color:inherit}.docs{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}.docs h3{font-size:18px}.docs ul{margin:0;padding-left:20px;columns:2 220px;column-gap:24px}.docs li{margin-bottom:4px}
+@media(max-width:820px){.ct{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="band">
+  <div class="wrap ct">
+    <div>
+      <h2>Book a free consultation</h2>
+      <p class="lead">Call, WhatsApp or walk in. We will help you pick the right course and college. Or fill in your details here and send them to us on WhatsApp.</p>
+      <div class="info">
+        <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><p><b>Call or WhatsApp</b><span><a href="tel:+919539137444">+91 9539137444</a> · <a href="https://wa.me/919539137444">WhatsApp</a></span></p></div>
+        <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><p><b>Email</b><span><a href="mailto:eduluxeducationsolutions@gmail.com">eduluxeducationsolutions@gmail.com</a></span></p></div>
+        <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><p><b>Visit us</b><span>775/A, 3rd Floor, AECS Layout, 'B' Block, Singasandra, Bangalore 560068</span></p></div>
+        <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><p><b>Libin Devasia</b><span>Education Consultant</span></p></div>
+      </div>
+      <div class="docs"><h3>Typical documents</h3><ul><li>Mark sheets (10th and 12th)</li><li>Transfer certificate</li><li>Passport-size photographs</li><li>ID proof (Aadhaar)</li><li>Entrance exam scorecard, if any</li><li>Caste or income certificate, if applicable</li></ul><p class="note">Document requirements differ by college. We will give you the exact list.</p></div>
+    </div>
+    <form id="enq" novalidate>
+      <label>Student name<input id="f-name" required autocomplete="name"></label>
+      <label>Phone or WhatsApp<input id="f-phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+      <label>12th stream<select id="f-stream"><option>Science, PCMB</option><option>Science, PCM</option><option>Science, PCB</option><option>Commerce</option><option>Arts</option><option>Other / diploma</option></select></label>
+      <label>12th status<select id="f-status"><option>Appearing this year</option><option>Passed</option><option>Waiting for results</option></select></label>
+      <label class="full">Course interested in<input id="f-course" list="clist" placeholder="Type or pick from the course finder"></label>
+      <datalist id="clist"></datalist>
+      <label>Entrance rank, if any<input id="f-rank" placeholder="e.g. KCET, COMEDK or NEET rank"></label>
+      <label>Email (optional)<input id="f-email" type="email" autocomplete="email"></label>
+      <label class="full">Preferred city or college, questions<textarea id="f-msg" placeholder="Bengaluru, Mysuru, Mangaluru, budget, hostel…"></textarea></label>
+      <button class="btn" type="submit">Continue to WhatsApp</button>
+      <div id="done" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:#2a0f35;color:#dcc6e4;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+footer h3{color:#fff;font-size:16px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+footer .logo{margin-bottom:12px;background:#fff;border-radius:14px;padding:10px 14px;display:inline-flex}footer .logo img{height:90px}
+.legal{border-top:1px solid #4a2a58;margin-top:36px;padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+@media(max-width:820px){footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-column:1/-1}}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top"><img src="logo.svg" alt="Edulux Education Solutions"></a>
+      <p>Admissions · Career guidance · Learning support</p><p>775/A, 3rd Floor, AECS Layout, 'B' Block, Singasandra, Bangalore 560068</p>
+    </div>
+    <div><h3>Courses</h3><ul id="fprog"></ul></div>
+    <div><h3>Company</h3><ul><li><a href="#about">About us</a></li><li><a href="#how">How it works</a></li><li><a href="#colleges">Colleges</a></li><li><a href="#exams">Entrance exams</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h3>Get in touch</h3><ul><li><a href="tel:+919539137444">+91 9539137444</a></li><li><a href="mailto:eduluxeducationsolutions@gmail.com">eduluxeducationsolutions@gmail.com</a></li><li><a href="#contact">Free consultation</a></li></ul></div>
+  </div>
+  <div class="wrap legal"><span>© <span id="yr"></span> Edulux Education Solutions. All rights reserved.</span><span>Details on this site are typical figures and may vary by college and year.</span></div>
+</footer>
+
+<script>
+{
+/* k: M = needs PCM, B = needs PCB, S = any science, A = any stream, G = after graduation */
+const C=[
+ {n:"Engineering (B.E / B.Tech)",r:"4 years · 12th with Physics, Chemistry and Maths (Biotechnology also accepts Biology) · KCET, COMEDK, JEE Main",i:"M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1",c:[
+  ["Computer Science (CSE)","4 yrs","Software developer, systems engineer, app developer","M"],["AI and Machine Learning","4 yrs","AI engineer, ML engineer, data scientist","M"],["Data Science","4 yrs","Data analyst, data engineer, BI analyst","M"],["Information Science (ISE)","4 yrs","Software engineer, IT consultant, database admin","M"],["Electronics and Communication","4 yrs","Embedded engineer, telecom engineer, VLSI engineer","M"],["Electrical and Electronics","4 yrs","Power engineer, control engineer, EV engineer","M"],["Mechanical","4 yrs","Design engineer, production engineer, quality engineer","M"],["Civil","4 yrs","Site engineer, structural designer, planner","M"],["Automobile","4 yrs","Vehicle design, testing, service engineer","M"],["Aerospace","4 yrs","Aerospace designer, avionics, maintenance engineer","M"],["Biotechnology","4 yrs","Research associate, bioprocess engineer, QA officer","S"],["Chemical","4 yrs","Process engineer, plant engineer, R&D","M"],["Robotics and Automation","4 yrs","Robotics engineer, automation engineer, PLC programmer","M"],["Cyber Security","4 yrs","Security analyst, ethical hacker, SOC analyst","M"]]},
+ {n:"Medical, dental, AYUSH and veterinary",r:"12th with Physics, Chemistry, Biology · NEET-UG required · counselling by central and state authorities",i:"M12 4v16M4 12h16",c:[
+  ["MBBS","5½ yrs","Doctor, surgeon, specialist (after PG), medical officer","B"],["BDS (Dental)","5 yrs","Dentist, dental surgeon","B"],["BAMS (Ayurveda)","5½ yrs","Ayurveda doctor","B"],["BHMS (Homoeopathy)","5½ yrs","Homoeopathic doctor","B"],["BUMS (Unani)","5½ yrs","Unani practitioner","B"],["BNYS (Naturopathy and Yoga)","5½ yrs","Naturopathy doctor, wellness","B"],["BVSc and AH (Veterinary)","5½ yrs","Veterinarian","B"]]},
+ {n:"Nursing and pharmacy",r:"12th with Science · durations include internships",i:"M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.5-8 11-8 11zM12 9v5M9.5 11.5h5",c:[
+  ["B.Sc Nursing","4 yrs","Staff nurse, clinical nurse, nurse educator · 12th with PCB","B"],["GNM","3½ yrs","Staff nurse, ward nurse, home care nurse · 12th pass, Science preferred","S"],["B.Pharm","4 yrs","Pharmacist, drug inspector, quality control, medical rep · PCM or PCB","S"],["Pharm D","6 yrs","Clinical pharmacist, pharmacovigilance, researcher · PCB or PCM","S"],["D.Pharm","2 yrs","Pharmacist · PCB or PCM","S"]]},
+ {n:"Allied health sciences",r:"12th with Physics, Chemistry, Biology · careers in healthcare beyond doctors and nurses",i:"M4 12h4l2-5 4 10 2-5h4",c:[
+  ["Medical Lab Technology","3 yrs + internship","Lab technologist, pathology technician","B"],["Radiology and Imaging","3 yrs + internship","Radiographer, CT / MRI technologist","B"],["Operation Theatre Technology","3 yrs + internship","OT technician, surgical assistant","B"],["Anaesthesia Technology","3 yrs + internship","Anaesthesia technician, ICU technician","B"],["Optometry","4 yrs","Optometrist, vision therapist, contact lens specialist","B"],["Physiotherapy (BPT)","4½ yrs","Physiotherapist, sports rehab specialist","B"],["Dialysis Technology","3 yrs + internship","Dialysis technician, renal care technologist","B"],["Cardiac Care Technology","3 yrs + internship","Cardiac technician, cath lab technologist","B"],["Occupational Therapy","4½ yrs","Occupational therapist, rehab specialist","B"],["Nutrition and Dietetics","3 yrs","Dietitian, clinical nutritionist, wellness coach","S"],["Public Health (BPH)","3 yrs","Public health officer · 12th Science","S"],["Paramedical diplomas (DMLT and others)","1 to 2 yrs","Technician assistant · 10th or 12th Science","S"]]},
+ {n:"Science and computer degrees",r:"12th with Science, or as noted · subjects and entrance tests vary by university",i:"M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3",c:[
+  ["B.Sc Physics, Chemistry, Maths","3 yrs","Researcher, teacher, analyst","M"],["B.Sc Life Sciences (Botany, Zoology, Microbiology)","3 yrs","Lab scientist, pharma, researcher","B"],["B.Sc Biotechnology","3 yrs","Research associate, QA officer","S"],["B.Sc Forensic Science","3 yrs","Forensic analyst, crime lab expert","S"],["B.Sc Environmental Science","3 yrs","Environment consultant, sustainability analyst","S"],["B.Sc Statistics / Maths","3 yrs","Statistician, data analyst, actuary","M"],["B.Sc Computer Science","3 yrs","Developer, IT analyst · Maths or Computer Science","M"],["BCA","3 yrs","Software developer, web developer, IT support · 12th pass, Maths preferred","A"],["Integrated M.Sc","5 yrs","Scientist, researcher · CUET, IISER, NISER tests","S"]]},
+ {n:"Trending courses for 2027",r:"The programmes students are choosing now · availability varies by college",i:"M13 2 4 14h7l-1 8 9-12h-7z",c:[
+  ["Generative AI","3 to 4 yrs","Generative AI developer, AI engineer","M"],["B.Sc Data Science","3 yrs","Data analyst, data scientist","M"],["Cloud Computing","3 to 4 yrs","Cloud engineer, DevOps engineer","M"],["Quantum Computing","4 yrs","Quantum software developer, researcher · select colleges","M"],["VLSI and Semiconductors","4 yrs + M.Tech","VLSI design and verification engineer","M"],["EV Technology","4 yrs","EV design, battery, powertrain engineer","M"],["Psychology","3 yrs","Counsellor, HR specialist, researcher","A"],["FinTech","3 yrs (UG)","FinTech analyst, risk analyst","A"],["BBA Data Analytics and AI","3 yrs","Business and marketing analyst","A"],["Food Science and Technology","3 to 4 yrs","Food technologist, QA officer","S"]]},
+ {n:"Management",r:"12th pass, any stream · after 12th: IPMAT, JIPMAT, NPAT, SET, CUET",i:"M4 20V10M10 20V4M16 20v-7M22 20H2",c:[
+  ["BBA / BBM","3 yrs","Business analyst, executive, entrepreneur","A"],["BMS","3 yrs","Management trainee, marketing, operations","A"],["Integrated MBA","5 yrs","Manager, consultant, analyst · IPMAT, NPAT, SET, CUET","A"]]},
+ {n:"Commerce, finance and law",r:"12th pass · professional course durations depend on how quickly each level is cleared",i:"M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0zM8 21h8",c:[
+  ["B.Com (General / Honours)","3 yrs","Accountant, tax executive, banking · Commerce preferred","A"],["Chartered Accountancy (CA)","About 4½ to 5 yrs","Chartered accountant, auditor · CA Foundation, Inter, Final (ICAI)","A"],["Company Secretary (CS)","3 to 4 yrs","Company secretary, compliance officer · CSEET (ICSI)","A"],["CMA (Cost and Management)","3 to 4 yrs","Cost accountant, financial controller · ICMAI exams","A"],["ACCA","Varies","International finance roles","A"],["B.A. Economics","3 yrs","Economist, analyst, banker · Maths preferred","A"],["BA LLB / BBA LLB / B.Com LLB","5 yrs","Lawyer, legal advisor, judicial services · CLAT, AILET, LSAT-India, state CETs","A"]]},
+ {n:"Arts, education and media",r:"12th pass, any stream · teaching jobs also need TET, CTET or similar tests",i:"M4 5h16v11H9l-5 4zM8 10h8",c:[
+  ["BA (History, Political Science, Sociology, English)","3 yrs","Teacher, writer, civil services aspirant","A"],["BA Journalism and Mass Communication","3 yrs","Journalist, PR executive, content creator","A"],["Animation, VFX and Multimedia","3 yrs","Animator, VFX artist, game designer","A"],["Film and Television Production","3 yrs","Filmmaker, editor, cinematographer · portfolio or test","A"],["BFA (Fine Arts)","4 yrs","Artist, illustrator, art director · portfolio or test","A"],["BSW (Social Work)","3 yrs","Social worker, NGO manager","A"],["Foreign languages (degree or diploma)","1 to 3 yrs","Translator, interpreter, BPO roles","A"],["D.El.Ed","2 yrs","Primary school teacher","A"],["Integrated B.Ed (BA B.Ed / B.Sc B.Ed)","4 yrs","School teacher · NCET","A"]]},
+ {n:"Design and architecture",r:"Portfolio or aptitude tests for most courses",i:"M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6",c:[
+  ["B.Arch (Architecture)","5 yrs","Architect, urban planner · PCM, NATA or JEE Main Paper 2","M"],["B.Des / Fashion / Interior Design","3 to 4 yrs","Designer, stylist, merchandiser, UX / UI designer · UCEED, NID DAT, NIFT, college tests","A"]]},
+ {n:"Aviation, hospitality, defence and marine",r:"Pilot, defence and maritime courses have medical, age and exam rules",i:"M2 16l20-6-2-3-7 2-5-6-2 1 3 6-5 2-2-2-1 1z",c:[
+  ["Hotel Management","3 to 4 yrs","Hotel manager, chef, event and hospitality manager","A"],["B.Sc / BBA Aviation","3 yrs","Airline operations, airport management","A"],["Commercial Pilot Licence (CPL)","18 to 24 months","Commercial pilot · Physics and Maths, DGCA medical","M"],["Aircraft Maintenance Engineering (AME)","2 to 3 yrs","Aircraft maintenance engineer · PCM","M"],["Cabin crew / hospitality diploma","6 months to 1 yr","Cabin crew, airport staff","A"],["Merchant Navy (Nautical Science, Marine Engineering)","3 to 4 yrs","Deck officer, marine engineer · PCM, IMU-CET","M"],["NDA (Army, Navy, Air Force)","Training after selection","Officer in the armed forces · UPSC exam, PCM for Air Force and Navy, age limits apply","A"]]},
+ {n:"Agriculture and skill courses",r:"Many diploma students can later move on to degree courses through lateral entry",i:"M12 21V10M12 10c0-4 3-6 7-6 0 4-3 6-7 6zM12 14c0-3-2.5-5-6-5 0 3 2.5 5 6 5z",c:[
+  ["B.Sc Agriculture","4 yrs","Agri officer, farm manager, researcher · PCB or PCM, state CET, CUET","S"],["B.Sc Horticulture","4 yrs","Horticulturist, nursery manager","S"],["B.Sc Forestry","4 yrs","Forest officer, ecologist","S"],["B.Tech Agricultural Engineering","4 yrs","Agricultural engineer · PCM","M"],["B.F.Sc (Fisheries)","4 yrs","Fisheries officer, aquaculture","S"],["B.Voc","3 yrs","Skill-based jobs in chosen sector","A"],["Short skill courses (NSDC)","Weeks to 1 yr","Job-ready skills","A"]]},
+ {n:"After graduation",r:"For graduates · entrance exams vary by course",i:"M3 9l9-5 9 5-9 5zM7 11v5c3 2 7 2 10 0v-5",c:[
+  ["MBA / PGDM","2 yrs","Manager across all sectors · CAT, XAT, CMAT, MAT, KMAT, PGCET","G"],["Executive MBA","1 to 2 yrs","Senior manager, team lead · degree plus work experience","G"],["M.Sc Nursing","2 yrs","Nurse educator, clinical nurse specialist · medical-surgical, community, child health, OBG, mental health","G"],["MD / MS","3 yrs","Specialist doctor, surgeon · NEET-PG","G"],["MDS","3 yrs","Dental specialist · NEET-MDS","G"],["M.Pharm","2 yrs","Pharma scientist · GPAT","G"],["M.Tech / M.E","2 yrs","Engineer, R&D, lecturer · GATE or PGCET","G"],["MCA","2 yrs","Software engineer, IT manager · NIMCET, state exams","G"],["M.Sc / M.Com / M.A.","2 yrs","Lecturer, scientist, finance executive · CUET-PG or university tests","G"],["LLB / LLM","3 yrs / 1 to 2 yrs","Advocate, corporate counsel, law professor","G"],["B.Ed / M.Ed","2 yrs","School teacher, teacher educator","G"],["MSW / MPH","2 yrs","Social worker, public health officer","G"]]}
+];
+const S=[["Talk to us","Share your marks, interests and goals."],["Choose a course","Compare courses and colleges that fit your plan, marks and budget."],["Get admitted","We guide you through forms, documents, entrance exams and deadlines."]];
+const W=[["Career guidance","One-to-one advice on streams, courses and careers after 12th or graduation.","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15 9l-2 4-4 2 2-4z"],["Admission support","Help with applications, documents, entrance exams and deadlines.","M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"],["Course and college selection","Options that match your marks, budget and interests.","M4 6h16M4 12h16M4 18h10"],["Learning resources","Guidance on preparing for entrance exams and bridge courses.","M4 19V6l8-3 8 3v13M9 19v-6h6v6"],["Skill development","Advice on skills and certifications that add value to your degree.","M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"]];
+const SC=[["Medical","NEET-UG"],["Engineering","KCET, COMEDK, JEE Main, JEE Advanced"],["Architecture","NATA, JEE Main Paper 2"],["Law","CLAT, AILET, LSAT-India"],["Management after 12th","IPMAT, JIPMAT, NPAT, SET, CUET"],["Design","UCEED, NID DAT, NIFT"],["Central universities","CUET-UG"],["Merchant Navy and defence","IMU-CET, NDA"]];
+const CO=[["Engineering","RV College of Engineering"],["Engineering","BMS College of Engineering"],["Engineering","MS Ramaiah Institute of Technology"],["Engineering","PES University"],["Engineering","Dayananda Sagar College of Engineering"],["Medical","St. John's Medical College"],["Medical","MS Ramaiah Medical College"],["Medical","Kempegowda Institute of Medical Sciences"],["Management · Law","Alliance University"],["Commerce · Management","Christ University"],["Arts and Science","St. Joseph's University"],["Multi-discipline","Jain University"]];
+/* Real testimonials only, shared with permission. Add entries like: ["Their words", "Name or initials", "Course, college, year"] */
+const T=[];
+const F=[["Is the consultation free?","Yes. You can call, WhatsApp or walk in to our Singasandra office for a free chat with our education consultants."],["Which courses can I join without an entrance exam?","Many courses such as BCA, BBA, B.Com, BA, B.Sc, nursing, allied health, design and hotel management admit students on 12th marks at most colleges. Engineering usually needs KCET, COMEDK or JEE Main, and MBBS, BDS and AYUSH courses need NEET-UG."],["What documents do I need for admission?","Usually 10th and 12th mark sheets, transfer certificate, passport-size photos, Aadhaar, any entrance scorecard, and caste or income certificate if applicable. Requirements differ by college, so we give you the exact list."],["Can you help with entrance exams and counselling?","Yes. We guide you on which exams to take, help with applications and deadlines, and advise on preparation and options after results."],["Do you also guide graduates?","Yes. We guide students after graduation for MBA, PGDM, M.Sc Nursing, M.Tech, MCA, law, education and other postgraduate courses."],["Where is your office?","775/A, 3rd Floor, AECS Layout, 'B' Block, Singasandra, Bangalore 560068. Call +91 9539137444 before you visit."]];
+const ic=(d,c)=>`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hl=(t,q)=>{if(!q)return esc(t);const i=t.toLowerCase().indexOf(q);return i<0?esc(t):esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length))};
+const ok={all:()=>true,M:k=>'MSA'.includes(k),B:k=>'BSA'.includes(k),A:k=>k==='A',G:k=>k==='G'};
+const cats=document.getElementById('cats'),qi=document.getElementById('q'),cnt=document.getElementById('count');
+let flt='all';
+const total=C.reduce((a,c)=>a+c.c.length,0);
+const draw=()=>{const q=qi.value.trim().toLowerCase();let n=0;
+ cats.innerHTML=C.map(c=>{const catHit=q&&c.n.toLowerCase().includes(q);const L=c.c.filter(x=>ok[flt](x[3])&&(!q||catHit||(x[0]+' '+x[2]).toLowerCase().includes(q)));if(!L.length)return'';n+=L.length;
+ return `<article class="cat"><header><div class="ic">${ic(c.i,'#9d33b0')}</div><h3>${hl(c.n,q)}</h3></header><p class="route">${esc(c.r)}</p><ul>${L.map(x=>`<li><button data-c="${esc(x[0])}">${hl(x[0],q)}</button><span>${esc(x[1])}</span><small>${hl(x[2],q)}</small></li>`).join('')}</ul></article>`}).join('');
+ cnt.textContent=n?`Showing ${n} of ${total} courses`:'No courses match. Try another word, or ask us about it below.'};
+draw();
+qi.addEventListener('input',draw);
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));flt=b.dataset.f;draw()}));
+const fc=document.getElementById('f-course');
+cats.addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;fc.value=b.dataset.c;fc.dispatchEvent(new Event('input',{bubbles:true}));document.getElementById('contact').scrollIntoView();document.getElementById('f-name').focus({preventScroll:true})});
+document.getElementById('clist').innerHTML=C.flatMap(c=>c.c.map(x=>`<option value="${esc(x[0])}">`)).join('');
+document.getElementById('steps').innerHTML=S.map((s,i)=>`<div class="step"><div class="n">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+document.getElementById('why').innerHTML=W.map(w=>`<li>${ic(w[2],'#bc458c').replace('width="26" height="26"','')}<div><h3>${w[0]}</h3><p>${w[1]}</p></div></li>`).join('');
+document.getElementById('sch').innerHTML=SC.map(s=>`<li><b>${s[0]}</b><span>${s[1]}</span></li>`).join('');
+document.getElementById('cols').innerHTML=CO.map(c=>`<div class="col"><span>${esc(c[0])}</span><b>${esc(c[1])}</b></div>`).join('');
+const tl=document.getElementById('tlist');tl.innerHTML=T.map(t=>`<figure><blockquote>${esc(t[0])}</blockquote><figcaption><b>${esc(t[1])}</b><span>${esc(t[2])}</span></figcaption></figure>`).join('');tl.hidden=!T.length;
+document.getElementById('faqs').innerHTML=F.map((f,i)=>`<details${i?'':' open'}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+document.getElementById('fprog').innerHTML=C.slice(0,6).map(c=>`<li><a href="#courses">${esc(c.n)}</a></li>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+const nav=document.getElementById('nav'),mb=document.getElementById('menu');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+const fm=document.getElementById('enq'),dn=document.getElementById('done');
+fm.addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i).value.trim(),n=g('f-name'),ph=g('f-phone');
+ dn.style.display='block';
+ if(!n||ph.replace(/\D/g,'').length<10){dn.textContent='Please add the student name and a 10-digit phone number.';return}
+ const lines=['Hi Edulux, I would like a free admission consultation.','Student name: '+n,'Phone: '+ph,'12th stream: '+g('f-stream'),'12th status: '+g('f-status')];
+ [['Course interested in','f-course'],['Entrance rank','f-rank'],['Email','f-email'],['Message','f-msg']].forEach(([l,i])=>{const v=g(i);if(v)lines.push(l+': '+v)});
+ const url='https://wa.me/919539137444?text='+encodeURIComponent(lines.join('\n'));
+ dn.innerHTML='';const p=document.createElement('p');p.style.margin='0 0 12px';p.textContent='Your details are ready. Tap below to send them to Edulux on WhatsApp, and we will call you back.';
+ const a=document.createElement('a');a.className='btn';a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Send on WhatsApp';a.style.cssText='background:#25a244;color:#fff';
+ const s=document.createElement('p');s.style.cssText='margin:10px 0 0;font-size:14px';s.textContent='No WhatsApp? Call +91 9539137444 or email eduluxeducationsolutions@gmail.com.';
+ dn.append(p,a,s);a.focus()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
